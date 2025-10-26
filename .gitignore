@@ -1,0 +1,6 @@
+/build
+/docs
+initREPO.sh
+compile_flags.txt
+CountLC.ps1
+.clangd
