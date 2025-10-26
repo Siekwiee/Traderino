@@ -1,6 +1,8 @@
 /build
 /docs
+/assets
 initREPO.sh
 compile_flags.txt
 CountLC.ps1
 .clangd
+runMain.sh
